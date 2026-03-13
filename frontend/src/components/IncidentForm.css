@@ -1,0 +1,163 @@
+.incident-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px 0 24px;
+}
+
+.incident-form {
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.95), #020617);
+  padding: 26px 24px 28px;
+  border-radius: 18px;
+  box-shadow:
+    0 20px 45px rgba(15, 23, 42, 0.98),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.incident-form h2 {
+  margin-top: 0;
+  color: #e5e7eb;
+  margin-bottom: 22px;
+  font-size: 22px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #cbd5f5;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 11px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-family: inherit;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(51, 65, 85, 0.9);
+  color: #e5e7eb;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.form-group textarea {
+  border-radius: 14px;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #6b7280;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: rgba(56, 189, 248, 0.75);
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(37, 99, 235, 0.85),
+    0 0 26px rgba(56, 189, 248, 0.7);
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.98), rgba(15, 23, 42, 0.92));
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.alert-error {
+  background: radial-gradient(circle at top left, rgba(220, 38, 38, 0.24), rgba(24, 24, 27, 0.95));
+  color: #fecaca;
+  border: 1px solid rgba(248, 113, 113, 0.7);
+  box-shadow:
+    0 18px 35px rgba(15, 23, 42, 0.95),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+}
+
+.alert-success {
+  background: radial-gradient(circle at top left, rgba(22, 163, 74, 0.28), rgba(5, 46, 22, 0.96));
+  color: #bbf7d0;
+  border: 1px solid rgba(52, 211, 153, 0.7);
+  box-shadow:
+    0 18px 35px rgba(15, 23, 42, 0.95),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+}
+
+.submit-btn {
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.9), rgba(37, 99, 235, 0.96));
+  color: #0b1120;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 1),
+    0 0 0 1px rgba(15, 23, 42, 0.95),
+    0 0 32px rgba(56, 189, 248, 0.9);
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.18s ease,
+    opacity 0.18s ease,
+    background 0.18s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    0 22px 50px rgba(15, 23, 42, 1),
+    0 0 0 1px rgba(15, 23, 42, 0.95),
+    0 0 40px rgba(56, 189, 248, 0.95);
+}
+
+.submit-btn:disabled {
+  background: radial-gradient(circle at top, rgba(31, 41, 55, 0.95), rgba(15, 23, 42, 0.99));
+  color: #6b7280;
+  cursor: not-allowed;
+  opacity: 0.9;
+  box-shadow:
+    0 10px 20px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(15, 23, 42, 0.95);
+}
+
+@media (max-width: 600px) {
+  .incident-form {
+    padding: 22px 18px 24px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .incident-form h2 {
+    font-size: 20px;
+  }
+}
+

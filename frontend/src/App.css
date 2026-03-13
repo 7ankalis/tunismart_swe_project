@@ -1,0 +1,67 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  /* main navbar visuals are defined globally in index.css */
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.navbar-logo {
+  /* typography and effects handled in index.css */
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  display: flex;
+}
+
+.nav-link {
+  /* base styling handled in index.css */
+}
+
+.nav-link.active {
+  background: radial-gradient(circle at top, rgba(37, 99, 235, 0.6), rgba(30, 64, 175, 0.9));
+  border-color: rgba(129, 140, 248, 0.9);
+  box-shadow:
+    0 12px 32px rgba(15, 23, 42, 0.95),
+    0 0 0 1px rgba(15, 23, 42, 0.9),
+    0 0 32px rgba(56, 189, 248, 0.7);
+}
+
+main {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .nav-menu {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+

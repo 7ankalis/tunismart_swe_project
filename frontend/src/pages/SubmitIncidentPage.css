@@ -1,0 +1,147 @@
+.submit-incident-page {
+  min-height: calc(100vh - 120px);
+  padding: 24px 0 32px;
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.16), transparent 55%),
+    radial-gradient(circle at bottom, rgba(129, 140, 248, 0.18), transparent 60%);
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  font-size: 30px;
+  color: #e5e7eb;
+  margin-bottom: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 650;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.page-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.info-section,
+.categories-info {
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.88), #020617);
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow:
+    0 20px 45px rgba(15, 23, 42, 0.98),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.info-section {
+  margin-top: 30px;
+}
+
+.categories-info {
+  margin-top: 30px;
+}
+
+.info-section h3,
+.categories-info h3 {
+  color: #e5e7eb;
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.info-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-section li {
+  padding: 10px 0;
+  color: #9ca3af;
+  line-height: 1.6;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.7);
+}
+
+.info-section li:last-child {
+  border-bottom: none;
+}
+
+.info-section strong {
+  color: #e5e7eb;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.category-card {
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.9), #020617);
+  padding: 18px 18px 20px;
+  border-radius: 14px;
+  border-left: 3px solid rgba(56, 189, 248, 0.85);
+  border-right: 1px solid rgba(37, 99, 235, 0.4);
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.98),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 22px 55px rgba(15, 23, 42, 1),
+    0 0 0 1px rgba(37, 99, 235, 0.8);
+  border-left-color: rgba(59, 130, 246, 0.9);
+  background: radial-gradient(circle at top, rgba(30, 64, 175, 0.7), #020617);
+}
+
+.category-card h4 {
+  margin: 0 0 8px 0;
+  color: #e5e7eb;
+  font-size: 15px;
+}
+
+.category-card p {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .submit-incident-page {
+    padding: 16px 0 24px;
+  }
+
+  .page-header h1 {
+    font-size: 24px;
+  }
+
+  .page-header {
+    margin-bottom: 24px;
+  }
+
+  .info-section,
+  .categories-info {
+    padding: 18px;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

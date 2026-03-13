@@ -1,0 +1,203 @@
+.incidents-container {
+  width: 100%;
+  padding: 20px 0 0;
+}
+
+.incidents-table-wrapper {
+  overflow-x: auto;
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.95), #020617);
+  border-radius: 18px;
+  box-shadow:
+    0 20px 45px rgba(15, 23, 42, 0.98),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(30, 64, 175, 0.6);
+}
+
+.incidents-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.incidents-table thead {
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 1), rgba(15, 23, 42, 0.9));
+  border-bottom: 1px solid rgba(30, 64, 175, 0.8);
+}
+
+.incidents-table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #9ca3af;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 11px;
+}
+
+.incidents-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(31, 41, 55, 0.9);
+  color: #e5e7eb;
+}
+
+.incident-row:nth-child(even) {
+  background: rgba(15, 23, 42, 0.94);
+}
+
+.incident-row:nth-child(odd) {
+  background: rgba(15, 23, 42, 0.99);
+}
+
+.incident-row:hover {
+  background: radial-gradient(circle at left, rgba(37, 99, 235, 0.35), rgba(15, 23, 42, 1));
+}
+
+.incidents-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.type-col {
+  font-weight: 500;
+  color: #38bdf8;
+}
+
+.description-col {
+  max-width: 260px;
+}
+
+.description-text {
+  display: inline-block;
+  word-break: break-word;
+  color: #e5e7eb;
+}
+
+.status-col {
+  text-align: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid transparent;
+}
+
+.badge-open {
+  background: radial-gradient(circle at top, rgba(251, 113, 133, 0.2), rgba(127, 29, 29, 0.95));
+  color: #fecaca;
+  border-color: rgba(248, 113, 113, 0.7);
+}
+
+.badge-in-progress {
+  background: radial-gradient(circle at top, rgba(59, 130, 246, 0.2), rgba(15, 23, 42, 0.95));
+  color: #bae6fd;
+  border-color: rgba(56, 189, 248, 0.7);
+}
+
+.badge-resolved {
+  background: radial-gradient(circle at top, rgba(22, 163, 74, 0.22), rgba(5, 46, 22, 0.95));
+  color: #bbf7d0;
+  border-color: rgba(52, 211, 153, 0.7);
+}
+
+.priority-col {
+  text-align: center;
+}
+
+.priority-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  border: 1px solid transparent;
+}
+
+.priority-low {
+  background: rgba(31, 41, 55, 0.9);
+  color: #e5e7eb;
+  border-color: rgba(75, 85, 99, 0.8);
+}
+
+.priority-medium {
+  background: radial-gradient(circle at top, rgba(250, 204, 21, 0.24), rgba(55, 48, 163, 0.95));
+  color: #fef3c7;
+  border-color: rgba(250, 204, 21, 0.65);
+}
+
+.priority-high {
+  background: radial-gradient(circle at top, rgba(248, 113, 113, 0.28), rgba(127, 29, 29, 0.96));
+  color: #fee2e2;
+  border-color: rgba(248, 113, 113, 0.8);
+}
+
+.service-col,
+.source-col {
+  font-size: 12px;
+  color: #cbd5f5;
+}
+
+.date-col {
+  font-size: 12px;
+  white-space: nowrap;
+  color: #9ca3af;
+}
+
+.location-col {
+  font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+  color: #9ca3af;
+}
+
+.coordinates {
+  display: inline-block;
+}
+
+.no-incidents {
+  text-align: center;
+  padding: 40px 20px;
+  color: #9ca3af;
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.95), #020617);
+  border-radius: 18px;
+  box-shadow:
+    0 20px 45px rgba(15, 23, 42, 0.98),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.no-incidents p {
+  margin: 0;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .incidents-table {
+    font-size: 12px;
+  }
+
+  .incidents-table th,
+  .incidents-table td {
+    padding: 10px;
+  }
+
+  .incidents-container {
+    padding: 10px 0 0;
+  }
+
+  .description-col {
+    max-width: 160px;
+  }
+}
+
